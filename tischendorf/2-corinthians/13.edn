@@ -1,0 +1,278 @@
+{:lang :nso,
+ :book :2-corinthians,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-18T08:24:21.966994514Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-13.11",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "e4e2f9d8e5570790f2f919c59a134537e032972bd9d0feb8a853def17986f0cd"}},
+ :receipts
+ {1 "2026-10-18T08:24:21.966994514Z",
+  2 "2026-10-18T08:24:21.966994514Z",
+  3 "2026-10-18T08:24:21.966994514Z",
+  4 "2026-10-18T08:24:21.966994514Z",
+  5 "2026-10-18T08:24:21.966994514Z",
+  6 "2026-10-18T08:24:21.966994514Z",
+  7 "2026-10-18T08:24:21.966994514Z",
+  8 "2026-10-18T08:24:21.966994514Z",
+  9 "2026-10-18T08:24:21.966994514Z",
+  10 "2026-10-18T08:24:21.966994514Z",
+  11 "2026-10-18T08:24:21.966994514Z",
+  12 "2026-10-18T08:24:21.966994514Z",
+  13 "2026-10-18T08:24:21.966994514Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τρίτον" "Gatelela la boraro"]
+   ["τοῦτο" "se"]
+   ["ἔρχομαι" "ke tla"]
+   ["πρὸς" "go"]
+   ["ὑμᾶς·" "lena"]
+   ["ἐπὶ" "go ya ka"]
+   ["στόματος" "molomo"]
+   ["δύο" "pedi"]
+   ["μαρτύρων" "bopaki"]
+   ["καὶ" "gomme"]
+   ["τριῶν" "tharo"]
+   ["σταθήσεται" "tla ema"]
+   ["πᾶν" "selo se sengwe le se sengwe"]
+   ["ῥῆμα." "lentšu"]],
+  2
+  [["προείρηκα" "ke boletše pele"]
+   ["καὶ" "gomme"]
+   ["προλέγω" "ke bolela pele"]
+   ["ὡς" "bjalo ka"]
+   ["παρὼν" "ge ke le gona"]
+   ["τὸ" "[art.]"]
+   ["δεύτερον" "la bobedi"]
+   ["καὶ" "gomme"]
+   ["ἀπὼν" "ge ke seyo"]
+   ["νῦν" "bjale"]
+   ["τοῖς" "[art.]"]
+   ["προημαρτηκόσιν" "bao ba bego ba dire sebe pele"]
+   ["καὶ" "le"]
+   ["τοῖς" "[art.]"]
+   ["λοιποῖς" "ba setseng"]
+   ["πᾶσιν," "bohle"]
+   ["ὅτι" "gore"]
+   ["ἐὰν" "ge"]
+   ["ἔλθω" "ke ka tla"]
+   ["εἰς" "go"]
+   ["τὸ" "[art.]"]
+   ["πάλιν" "gape"]
+   ["οὐ" "ga"]
+   ["φείσομαι," "ke tla se ikhohomosa"]],
+  3
+  [["ἐπεὶ" "go tlologa gore"]
+   ["δοκιμὴν" "teko"]
+   ["ζητεῖτε" "le nyaka"]
+   ["τοῦ" "[art.]"]
+   ["ἐν" "go"]
+   ["ἐμοὶ" "nna"]
+   ["λαλοῦντος" "yo a bolelago"]
+   ["Χριστοῦ·" "Kriste"]
+   ["ὃς" "yena"]
+   ["εἰς" "go"]
+   ["ὑμᾶς" "lena"]
+   ["οὐκ" "ga"]
+   ["ἀσθενεῖ" "a fokola"]
+   ["ἀλλὰ" "eupša"]
+   ["δυνατεῖ" "a matifa"]
+   ["ἐν" "go"]
+   ["ὑμῖν." "lena"]],
+  4
+  [["καὶ" "Gomme"]
+   ["γὰρ" "gore"]
+   ["ἐσταυρώθη" "o ile a fedišwa sefapanong"]
+   ["ἐξ" "go tšwa"]
+   ["ἀσθενείας," "go fokola"]
+   ["ἀλλὰ" "eupša"]
+   ["ζῇ" "o phela"]
+   ["ἐκ" "go tšwa"]
+   ["δυνάμεως" "maatla"]
+   ["θεοῦ." "Modimo"]
+   ["καὶ" "gomme"]
+   ["γὰρ" "gore"]
+   ["ἡμεῖς" "rena"]
+   ["ἀσθενοῦμεν" "re fokola"]
+   ["ἐν" "go"]
+   ["αὐτῷ," "yena"]
+   ["ἀλλὰ" "eupša"]
+   ["ζήσομεν" "re tla phela"]
+   ["σὺν" "le"]
+   ["αὐτῷ" "yena"]
+   ["ἐκ" "go tšwa"]
+   ["δυνάμεως" "maatla"]
+   ["θεοῦ" "Modimo"]
+   ["εἰς" "go ya"]
+   ["ὑμᾶς." "lena"]],
+  5
+  [["ἑαυτοὺς" "me"]
+   ["πειράζετε" "le ikitše"]
+   ["εἰ" "gefa"]
+   ["ἐστὲ" "le le"]
+   ["ἐν" "go"]
+   ["τῇ" "[art.]"]
+   ["πίστει," "tumelong"]
+   ["ἑαυτοὺς" "me"]
+   ["δοκιμάζετε·" "le kolotše"]
+   ["ἢ" "goba"]
+   ["οὐκ" "ga"]
+   ["ἐπιγινώσκετε" "le tseba"]
+   ["ἑαυτοὺς" "me"]
+   ["ὅτι" "gore"]
+   ["Χριστὸς" "Kriste"]
+   ["Ἰησοῦς" "Jesu"]
+   ["ἐν" "go"]
+   ["ὑμῖν;" "lena"]
+   ["εἰ" "ge e le gore"]
+   ["μήτι" "aa"]
+   ["ἀδόκιμοί" "ba ganetšwego"]
+   ["ἐστε." "le le"]],
+  6
+  [["ἐλπίζω" "ke tshepiša"]
+   ["δὲ" "eupša"]
+   ["ὅτι" "gore"]
+   ["γνώσεσθε" "le tla tseba"]
+   ["ὅτι" "gore"]
+   ["ἡμεῖς" "rena"]
+   ["οὐκ" "ga"]
+   ["ἐσμὲν" "re le"]
+   ["ἀδόκιμοι." "ba ganetšwego"]],
+  7
+  [["εὐχόμεθα" "Re thapela"]
+   ["δὲ" "eupša"]
+   ["πρὸς" "go"]
+   ["τὸν" "[art.]"]
+   ["θεὸν" "Modimo"]
+   ["μὴ" "go se"]
+   ["ποιῆσαι" "go dire"]
+   ["ὑμᾶς" "lena"]
+   ["κακὸν" "sebe"]
+   ["μηδέν," "sepe"]
+   ["οὐχ" "go se"]
+   ["ἵνα" "gore"]
+   ["ἡμεῖς" "rena"]
+   ["δόκιμοι" "ba dumelelwago"]
+   ["φανῶμεν," "re ka bontšhwa"]
+   ["ἀλλ'" "eupša"]
+   ["ἵνα" "gore"]
+   ["ὑμεῖς" "lena"]
+   ["τὸ" "[art.]"]
+   ["καλὸν" "se botse"]
+   ["ποιῆτε," "le dire"]
+   ["ἡμεῖς" "rena"]
+   ["δὲ" "eupša"]
+   ["ὡς" "bjalo ka"]
+   ["ἀδόκιμοι" "ba ganetšwego"]
+   ["ὦμεν." "re le"]],
+  8
+  [["οὐ" "ga"]
+   ["γὰρ" "gore"]
+   ["δυνάμεθά" "re ka kgona"]
+   ["τι" "sepe"]
+   ["κατὰ" "kgahlanong le"]
+   ["τῆς" "[art.]"]
+   ["ἀληθείας," "nnete"]
+   ["ἀλλὰ" "eupša"]
+   ["ὑπὲρ" "bakeng sa"]
+   ["τῆς" "[art.]"]
+   ["ἀληθείας." "nnete"]],
+  9
+  [["χαίρομεν" "re thabile"]
+   ["γὰρ" "ka gobane"]
+   ["ὅταν" "ge"]
+   ["ἡμεῖς" "rena"]
+   ["ἀσθενῶμεν," "re fokola"]
+   ["ὑμεῖς" "lona"]
+   ["δὲ" "eupša"]
+   ["δυνατοὶ" "ba maatla"]
+   ["ἦτε·" "le be le"]
+   ["τοῦτο" "se"]
+   ["καὶ" "gomme"]
+   ["εὐχόμεθα," "re thapela"]
+   ["τὴν" "[art.]"]
+   ["ὑμῶν" "ya lona"]
+   ["κατάρτισιν." "phethagatšo"]],
+  10
+  [["διὰ" "ka baka la"]
+   ["τοῦτο" "se"]
+   ["ταῦτα" "dilo tše"]
+   ["ἀπὼν" "ge ke se gona"]
+   ["γράφω," "ke ngwala"]
+   ["ἵνα" "gore"]
+   ["παρὼν" "ge ke gona"]
+   ["μὴ" "ga"]
+   ["ἀποτόμως" "ka kgekgetho"]
+   ["χρήσωμαι" "ke šomiše"]
+   ["κατὰ" "go ya ka"]
+   ["τὴν" "[art.]"]
+   ["ἐξουσίαν" "maatla"]
+   ["ἣν" "ye"]
+   ["ὁ" "[art.]"]
+   ["κύριος" "Morena"]
+   ["ἔδωκέν" "o file"]
+   ["μοι," "go nna"]
+   ["εἰς" "bakeng sa"]
+   ["οἰκοδομὴν" "go aga"]
+   ["καὶ" "gomme"]
+   ["οὐκ" "aowa"]
+   ["εἰς" "bakeng sa"]
+   ["καθαίρεσιν." "go phunya"]],
+  11
+  [["Λοιπόν," "Mafelelo"]
+   ["ἀδελφοί," "baši"]
+   ["χαίρετε," "lo thabe"]
+   ["καταρτίζεσθε," "lo phethagatšwe"]
+   ["παρακαλεῖσθε," "lo kgotsofetšwe"]
+   ["τὸ" "[art.]"]
+   ["αὐτὸ" "sona"]
+   ["φρονεῖτε," "lo nagane"]
+   ["εἰρηνεύετε," "lo kgotsofetše"]
+   ["καὶ" "gomme"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Modimo"]
+   ["τῆς" "[art.]"]
+   ["ἀγάπης" "ya lerato"]
+   ["καὶ" "le"]
+   ["εἰρήνης" "ya kagiso"]
+   ["ἔσται" "o tla ba"]
+   ["μεθ'" "le"]
+   ["ὑμῶν." "lena"]],
+  12
+  [["ἀσπάσασθε" "lo dumešane"]
+   ["ἀλλήλους" "mo go yo mongwe le yo mongwe"]
+   ["ἐν" "ka"]
+   ["ἁγίῳ" "boikgethwa"]
+   ["φιλήματι." "thomo"]
+   ["ἀσπάζονται" "ba dumeša"]
+   ["ὑμᾶς" "lona"]
+   ["οἱ" "[art.]"]
+   ["ἅγιοι" "ba ikgethilego"]
+   ["πάντες." "bohle"]],
+  13
+  [["Ἡ" "[art.]"]
+   ["χάρις" "mohau"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου" "wa Morena"]
+   ["Ἰησοῦ" "wa Jesu"]
+   ["Χριστοῦ" "wa Kreste"]
+   ["καὶ" "le"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη" "lerato"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "wa Modimo"]
+   ["καὶ" "le"]
+   ["ἡ" "[art.]"]
+   ["κοινωνία" "kabelano"]
+   ["τοῦ" "[art.]"]
+   ["ἁγίου" "wa Moya"]
+   ["πνεύματος" "yo a ikgethilego"]
+   ["μετὰ" "le"]
+   ["πάντων" "ba bohle"]
+   ["ὑμῶν." "ya lona"]]}}

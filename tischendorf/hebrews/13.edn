@@ -1,0 +1,442 @@
+{:lang :nso,
+ :book :hebrews,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-18T08:24:21.966994514Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-13.11",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "cc403ec0e48806f2a1badcd65a31e3b88c4a41bb63869ccbcd842aebecac3609"}},
+ :receipts
+ {1 "2026-10-18T08:24:21.966994514Z",
+  2 "2026-10-18T08:24:21.966994514Z",
+  3 "2026-10-18T08:24:21.966994514Z",
+  4 "2026-10-18T08:24:21.966994514Z",
+  5 "2026-10-18T08:24:21.966994514Z",
+  6 "2026-10-18T08:24:21.966994514Z",
+  7 "2026-10-18T08:24:21.966994514Z",
+  8 "2026-10-18T08:24:21.966994514Z",
+  9 "2026-10-18T08:24:21.966994514Z",
+  10 "2026-10-18T08:24:21.966994514Z",
+  11 "2026-10-18T08:24:21.966994514Z",
+  12 "2026-10-18T08:24:21.966994514Z",
+  13 "2026-10-18T08:24:21.966994514Z",
+  14 "2026-10-18T08:24:21.966994514Z",
+  15 "2026-10-18T08:24:21.966994514Z",
+  16 "2026-10-18T08:24:21.966994514Z",
+  17 "2026-10-18T08:24:21.966994514Z",
+  18 "2026-10-18T08:24:21.966994514Z",
+  19 "2026-10-18T08:24:21.966994514Z",
+  20 "2026-10-18T08:24:21.966994514Z",
+  21 "2026-10-18T08:24:21.966994514Z",
+  22 "2026-10-18T08:24:21.966994514Z",
+  23 "2026-10-18T08:24:21.966994514Z",
+  24 "2026-10-18T08:24:21.966994514Z",
+  25 "2026-10-18T08:24:21.966994514Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἡ" "[art.]"]
+   ["φιλαδελφία" "lorato la bana ba mmae bobedi"]
+   ["μενέτω." "a dule"]],
+  2
+  [["τῆς" "[art.]"]
+   ["φιλοξενίας" "boikgethelo bja bafeti"]
+   ["μὴ" "o se ke"]
+   ["ἐπιλανθάνεσθε·" "la lebala"]
+   ["διὰ" "ka lebaka la"]
+   ["ταύτης" "ye"]
+   ["γὰρ" "gobe"]
+   ["ἔλαθόν" "ba ile ba utolla"]
+   ["τινες" "bangwe"]
+   ["ξενίσαντες" "ba amogetše"]
+   ["ἀγγέλους." "baošwela"]],
+  3
+  [["μιμνῄσκεσθε" "le gopole"]
+   ["τῶν" "[art.]"]
+   ["δεσμίων" "ba phatlogilego"]
+   ["ὡς" "bjalo ka"]
+   ["συνδεδεμένοι," "go phatlogana le wona"]
+   ["τῶν" "[art.]"]
+   ["κακουχουμένων" "ba a hlohleletšwago"]
+   ["ὡς" "bjalo ka"]
+   ["καὶ" "gomme"]
+   ["αὐτοὶ" "lena ka boyena"]
+   ["ὄντες" "le le"]
+   ["ἐν" "ka"]
+   ["σώματι." "mmele"]],
+  4
+  [["τίμιος" "wa kgorwa"]
+   ["ὁ" "[art.]"]
+   ["γάμος" "lenyalo"]
+   ["ἐν" "go"]
+   ["πᾶσιν" "bohle"]
+   ["καὶ" "gomme"]
+   ["ἡ" "[art.]"]
+   ["κοίτη" "phošo ya bothalale"]
+   ["ἀμίαντος," "e se nago sefatlo"]
+   ["πόρνους" "bahunši"]
+   ["γὰρ" "gobe"]
+   ["καὶ" "le"]
+   ["μοιχοὺς" "bakhwele"]
+   ["κρινεῖ" "o tla a kgetha"]
+   ["ὁ" "[art.]"]
+   ["θεός." "Modimo"]],
+  5
+  [["ἀφιλάργυρος" "o se ke wa rata tšhelete kudu"]
+   ["ὁ" "[art.]"]
+   ["τρόπος," "mekgwa ya lona"]
+   ["ἀρκούμενοι" "ba dumedilego"]
+   ["τοῖς" "[art.]"]
+   ["παροῦσιν·" "dilo tše di lego gona"]
+   ["αὐτὸς" "yena ka noši"]
+   ["γὰρ" "gobe"]
+   ["εἴρηκεν," "o boletše"]
+   ["οὐ" "ga"]
+   ["μή" "ke"]
+   ["σε" "wena"]
+   ["ἀνῶ" "ke tlo go tlogela"]
+   ["οὐδ'" "le gape"]
+   ["οὐ" "ga"]
+   ["μή" "ke"]
+   ["σε" "wena"]
+   ["ἐγκαταλείπω," "ke tlo go lahl"]],
+  6
+  [["ὥστε" "ge go le bjalo"]
+   ["θαρροῦντας" "re ba le bopaki"]
+   ["ἡμᾶς" "re"]
+   ["λέγειν," "go re"]
+   ["κύριος" "Morena"]
+   ["ἐμοὶ" "go nna"]
+   ["βοηθός," "mokemi"]
+   ["οὐ" "aowa"]
+   ["φοβηθήσομαι·" "ke tla šaba"]
+   ["τί" "eng"]
+   ["ποιήσει" "o tla dira"]
+   ["μοι" "go nna"]
+   ["ἄνθρωπος;" "motho"]],
+  7
+  [["Μνημονεύετε" "Gopolang"]
+   ["τῶν" "[art.]"]
+   ["ἡγουμένων" "ba okametšego"]
+   ["ὑμῶν," "lona"]
+   ["οἵτινες" "bao"]
+   ["ἐλάλησαν" "ba boletše"]
+   ["ὑμῖν" "go lona"]
+   ["τὸν" "[art.]"]
+   ["λόγον" "lentšu"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ," "Modimo"]
+   ["ὧν" "ya bona"]
+   ["ἀναθεωροῦντες" "go lebelela ka tlhokomelo"]
+   ["τὴν" "[art.]"]
+   ["ἔκβασιν" "mokgwa wa go feta"]
+   ["τῆς" "[art.]"]
+   ["ἀναστροφῆς" "bophelo bja bona"]
+   ["μιμεῖσθε" "Latelang"]
+   ["τὴν" "[art.]"]
+   ["πίστιν." "tumelo"]],
+  8
+  [["Ἰησοῦς" "Jesu"]
+   ["Χριστὸς" "Kreste"]
+   ["ἐχθὲς" "maabane"]
+   ["καὶ" "gomme"]
+   ["σήμερον" "lehono"]
+   ["ὁ" "[art.]"]
+   ["αὐτός," "yena"]
+   ["καὶ" "gomme"]
+   ["εἰς" "go fihla"]
+   ["τοὺς" "[art.]"]
+   ["αἰῶνας." "megwagayamegwaga"]],
+  9
+  [["διδαχαῖς" "ditaelong"]
+   ["ποικίλαις" "difaofaogo"]
+   ["καὶ" "le"]
+   ["ξέναις" "dikgopolo tše sa tšwago pele"]
+   ["μὴ" "o se ke"]
+   ["παραφέρεσθε·" "wa tlogelwa o ruswa"]
+   ["καλὸν" "ke se se botse"]
+   ["γὰρ" "gobane"]
+   ["χάριτι" "ka mohau"]
+   ["βεβαιοῦσθαι" "go tišega"]
+   ["τὴν" "[art.]"]
+   ["καρδίαν," "pelo"]
+   ["οὐ" "aowa"]
+   ["βρώμασιν," "dijo"]
+   ["ἐν" "ka"]
+   ["οἷς" "tšeo"]
+   ["οὐκ" "aowa"]
+   ["ὠφελήθησαν" "ba ile ba phološa"]
+   ["οἱ" "[art.]"]
+   ["περιπατοῦντες." "ba sepelago"]],
+  10
+  [["Ἔχομεν" "Re na le"]
+   ["θυσιαστήριον" "aletare"]
+   ["ἐξ" "go tšwa"]
+   ["οὗ" "yeo"]
+   ["φαγεῖν" "go ja"]
+   ["οὐκ" "aowa"]
+   ["ἔχουσιν" "ba na le"]
+   ["ἐξουσίαν" "tokologo"]
+   ["οἱ" "[art.]"]
+   ["τῇ" "[art.]"]
+   ["σκηνῇ" "tenteng"]
+   ["λατρεύοντες." "ba šomago"]],
+  11
+  [["ὧν" "tša"]
+   ["γὰρ" "gobane"]
+   ["εἰσφέρεται" "e isiwa ka gare"]
+   ["ζώων" "diphoofolo tše diphelago"]
+   ["τὸ" "[art.]"]
+   ["αἷμα" "madi"]
+   ["περὶ" "ka ga"]
+   ["ἁμαρτίας" "sebe"]
+   ["εἰς" "go ya"]
+   ["τὰ" "[art.]"]
+   ["ἅγια" "dilo tše di kgethilego"]
+   ["διὰ" "ka"]
+   ["τοῦ" "[art.]"]
+   ["ἀρχιερέως," "moperisita mogolo"]
+   ["τούτων" "tša tšona"]
+   ["τὰ" "[art.]"]
+   ["σώματα" "mebele"]
+   ["κατακαίεται" "e fišwa ka moka"]
+   ["ἔξω" "ka ntle"]
+   ["τῆς" "[art.]"]
+   ["παρεμβολῆς." "kampa"]],
+  12
+  [["διὸ" "ka baka la seo"]
+   ["καὶ" "gape"]
+   ["Ἰησοῦς," "Jesu"]
+   ["ἵνα" "gore a kgone go"]
+   ["ἁγιάσῃ" "a kgethe"]
+   ["διὰ" "ka"]
+   ["τοῦ" "[art.]"]
+   ["ἰδίου" "ya yena"]
+   ["αἵματος" "madi"]
+   ["τὸν" "[art.]"]
+   ["λαόν," "setšhaba"]
+   ["ἔξω" "ka ntle"]
+   ["τῆς" "[art.]"]
+   ["πύλης" "kgoro"]
+   ["ἔπαθεν." "o hlwetše"]],
+  13
+  [["τοίνυν" "ka fao bjale"]
+   ["ἐξερχώμεθα" "a re tlogele go tšwa"]
+   ["πρὸς" "go ya go"]
+   ["αὐτὸν" "yena"]
+   ["ἔξω" "ka ntle"]
+   ["τῆς" "[art.]"]
+   ["παρεμβολῆς," "kampa"]
+   ["τὸν" "[art.]"]
+   ["ὀνειδισμὸν" "tlogošo"]
+   ["αὐτοῦ" "ya yena"]
+   ["φέροντες·" "re be re rwala"]],
+  14
+  [["οὐ" "a sego"]
+   ["γὰρ" "gobane"]
+   ["ἔχομεν" "re na le"]
+   ["ὧδε" "mo"]
+   ["μένουσαν" "e dutšago"]
+   ["πόλιν," "toropo"]
+   ["ἀλλὰ" "eupša"]
+   ["τὴν" "[art.]"]
+   ["μέλλουσαν" "e tlango"]
+   ["ἐπιζητοῦμεν." "e re nyakago ka tiišo"]],
+  15
+  [["Δι'" "ka"]
+   ["αὐτοῦ" "yena"]
+   ["οὖν" "ka fao"]
+   ["ἀναφέρωμεν" "a re tlhatlose"]
+   ["θυσίαν" "sehlabelo"]
+   ["αἰνέσεως" "sa go leboga"]
+   ["διαπαντὸς" "ka mehla"]
+   ["τῷ" "[art.]"]
+   ["θεῷ," "Modimo"]
+   ["τοῦτ'" "se"]
+   ["ἔστιν" "ke"]
+   ["καρπὸν" "poelo"]
+   ["χειλέων" "ya melomo"]
+   ["ὁμολογούντων" "e gopolago"]
+   ["τῷ" "[art.]"]
+   ["ὀνόματι" "leinong"]
+   ["αὐτοῦ." "la yena"]],
+  16
+  [["τῆς" "[art.]"]
+   ["δὲ" "eupša"]
+   ["εὐποιΐας" "go dira botse"]
+   ["καὶ" "le"]
+   ["κοινωνίας" "kabo"]
+   ["μὴ" "se ke"]
+   ["ἐπιλανθάνεσθε," "le ganaleng"]
+   ["τοιαύταις" "tše bjalo"]
+   ["γὰρ" "gobane"]
+   ["θυσίαις" "dihlabelong"]
+   ["εὐαρεστεῖται" "go a kgahla"]
+   ["ὁ" "[art.]"]
+   ["θεός." "Modimo"]],
+  17
+  [["Πείθεσθε" "Le iketleng go"]
+   ["τοῖς" "[art.]"]
+   ["ἡγουμένοις" "ba ba okametšego"]
+   ["ὑμῶν" "ga lona"]
+   ["καὶ" "gomme"]
+   ["ὑπείκετε," "le inkele"]
+   ["αὐτοὶ" "bona"]
+   ["γὰρ" "gobane"]
+   ["ἀγρυπνοῦσιν" "ba phedisa boikušo"]
+   ["ὑπὲρ" "bakeng sa"]
+   ["τῶν" "[art.]"]
+   ["ψυχῶν" "mešomo"]
+   ["ὑμῶν" "ya lona"]
+   ["ὡς" "bjalo ka"]
+   ["λόγον" "taba"]
+   ["ἀποδώσοντες," "ba tla go buša"]
+   ["ἵνα" "gore"]
+   ["μετὰ" "ka"]
+   ["χαρᾶς" "takatšo"]
+   ["τοῦτο" "seo"]
+   ["ποιῶσιν" "ba se dirago"]
+   ["καὶ" "gomme"]
+   ["μὴ" "a sego"]
+   ["στενάζοντες," "ba hudišago"]
+   ["ἀλυσιτελὲς" "ga go phumolo go lona"]
+   ["γὰρ" "gobane"]
+   ["ὑμῖν" "go lona"]
+   ["τοῦτο." "se"]],
+  18
+  [["Προσεύχεσθε" "Le thapeng"]
+   ["περὶ" "ka ga"]
+   ["ἡμῶν," "ra rena"]
+   ["πειθόμεθα" "re ineela"]
+   ["γὰρ" "gobane"]
+   ["ὅτι" "gore"]
+   ["καλὴν" "botse"]
+   ["συνείδησιν" "letswalo"]
+   ["ἔχομεν," "re na le"]
+   ["ἐν" "ka"]
+   ["πᾶσιν" "dilo tšohle"]
+   ["καλῶς" "gabotse"]
+   ["θέλοντες" "re nyaka"]
+   ["ἀναστρέφεσθαι." "go phela"]],
+  19
+  [["περισσοτέρως" "ka tlhaho e oketšegilego"]
+   ["δὲ" "eupša"]
+   ["παρακαλῶ" "ke kgopeletša"]
+   ["τοῦτο" "se"]
+   ["ποιῆσαι" "go se dira"]
+   ["ἵνα" "gore"]
+   ["τάχιον" "ka lebelo"]
+   ["ἀποκατασταθῶ" "ke boeletšwe go lona"]
+   ["ὑμῖν." "go lona"]],
+  20
+  [["Ὁ" "[a.]"]
+   ["δὲ" "gomme"]
+   ["θεὸς" "Modimo"]
+   ["τῆς" "[a.]"]
+   ["εἰρήνης," "kagiso"]
+   ["ὁ" "[a.]"]
+   ["ἀναγαγὼν" "yo a hloditšego"]
+   ["ἐκ" "go tšwa"]
+   ["νεκρῶν" "bafu"]
+   ["τὸν" "[a.]"]
+   ["ποιμένα" "moleki"]
+   ["τῶν" "[a.]"]
+   ["προβάτων" "dinku"]
+   ["τὸν" "[a.]"]
+   ["μέγαν" "mogolo"]
+   ["ἐν" "ka"]
+   ["αἵματι" "mading"]
+   ["διαθήκης" "kgwerano"]
+   ["αἰωνίου," "ya go sa fele"]
+   ["τὸν" "[a.]"]
+   ["κύριον" "Morena"]
+   ["ἡμῶν" "wa rena"]
+   ["Ἰησοῦν," "Jesu"]],
+  21
+  [["καταρτίσαι" "go phethagatša"]
+   ["ὑμᾶς" "lona"]
+   ["ἐν" "ka"]
+   ["παντὶ" "ngwe le ngwe"]
+   ["ἀγαθῷ" "se botse"]
+   ["εἰς" "go fihla"]
+   ["τὸ" "[a.]"]
+   ["ποιῆσαι" "go dira"]
+   ["τὸ" "[a.]"]
+   ["θέλημα" "thato"]
+   ["αὐτοῦ," "ya gagwe"]
+   ["ποιῶν" "a e dirago"]
+   ["ἐν" "ka"]
+   ["ἡμῖν" "rena"]
+   ["τὸ" "[a.]"]
+   ["εὐάρεστον" "se a dumedisago"]
+   ["ἐνώπιον" "pele ga"]
+   ["αὐτοῦ" "gagwe"]
+   ["διὰ" "ka"]
+   ["Ἰησοῦ" "Jesu"]
+   ["Χριστοῦ," "Keresete"]
+   ["ᾧ" "yoo"]
+   ["ἡ" "[a.]"]
+   ["δόξα" "kgodiso"]
+   ["εἰς" "go fihla"]
+   ["τοὺς" "[a.]"]
+   ["αἰῶνας" "mengwaga"]
+   ["τῶν" "[a.]"]
+   ["αἰώνων·" "ya go sa fele"]
+   ["ἀμήν." "Ame"]],
+  22
+  [["Παρακαλῶ" "Ke kgopela"]
+   ["δὲ" "gomme"]
+   ["ὑμᾶς," "lona"]
+   ["ἀδελφοί," "baetaledi"]
+   ["ἀνέχεσθε" "dumelelanang le"]
+   ["τοῦ" "[a.]"]
+   ["λόγου" "lentšu"]
+   ["τῆς" "[a.]"]
+   ["παρακλήσεως," "ya tlhotlomoriso"]
+   ["καὶ" "le"]
+   ["γὰρ" "gobane"]
+   ["διὰ" "ka"]
+   ["βραχέων" "khutšo"]
+   ["ἐπέστειλα" "ke le ngwadile"]
+   ["ὑμῖν." "lona"]],
+  23
+  [["γινώσκετε" "Le tseba"]
+   ["τὸν" "[a.]"]
+   ["ἀδελφὸν" "mogolwane"]
+   ["ἡμῶν" "wa rena"]
+   ["Τιμόθεον" "Timotheo"]
+   ["ἀπολελυμένον," "yo a lokollotšwego"]
+   ["μεθ'" "le"]
+   ["οὗ" "yena"]
+   ["ἐὰν" "ge"]
+   ["τάχιον" "ganyane"]
+   ["ἔρχηται" "a tla"]
+   ["ὄψομαι" "ke tla bona"]
+   ["ὑμᾶς." "lona"]],
+  24
+  [["ἀσπάσασθε" "Lo dumedisang"]
+   ["πάντας" "bohle"]
+   ["τοὺς" "[a.]"]
+   ["ἡγουμένους" "ba ba okametšego"]
+   ["ὑμῶν" "lona"]
+   ["καὶ" "le"]
+   ["πάντας" "bohle"]
+   ["τοὺς" "[a.]"]
+   ["ἁγίους." "ba kgethwago"]
+   ["ἀσπάζονται" "Ba dumedisa"]
+   ["ὑμᾶς" "lona"]
+   ["οἱ" "[a.]"]
+   ["ἀπὸ" "go tšwa"]
+   ["τῆς" "[a.]"]
+   ["Ἰταλίας." "Itale"]],
+  25
+  [["Ἡ" "[a.]"]
+   ["χάρις" "mohau"]
+   ["μετὰ" "le"]
+   ["πάντων" "bohle"]
+   ["ὑμῶν." "lona"]]}}
